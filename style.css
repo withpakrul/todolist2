@@ -1,0 +1,181 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Container Utama Aplikasi */
+.main-app-container {
+    display: flex;
+    min-height: 100vh;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* CSS untuk Navbar Samping */
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar-title {
+    color: #fff;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-item {
+    margin-bottom: 10px;
+}
+
+.menu-item a {
+    display: block;
+    color: #ecf0f1;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.menu-item a:hover {
+    background-color: #34495e;
+}
+
+.menu-item.active a {
+    background-color: #007bff;
+    font-weight: bold;
+}
+
+/* CSS untuk Konten Utama */
+.content-container {
+    flex-grow: 1;
+    background: #fff;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.header-content {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+/* Gaya untuk elemen to-do list yang sudah ada */
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    font-size: 16px;
+}
+
+#add-task-btn {
+    padding: 10px 15px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    font-size: 16px;
+}
+
+#add-task-btn:hover {
+    background-color: #0056b3;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#task-list li {
+    background: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#task-list li span {
+    flex-grow: 1;
+}
+
+/* Gaya tambahan untuk checkbox, tombol penting, dan tombol hapus */
+#task-list li .task-actions {
+    display: flex;
+    gap: 10px;
+}
+
+#task-list li input[type="checkbox"] {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.important-btn {
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.important-btn:hover {
+    background-color: #e0a800;
+}
+
+.important-btn.is-important {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.action-container {
+    margin-top: 20px;
+    text-align: right;
+}
+
+#move-task-btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#move-task-btn:hover {
+    background-color: #218838;
+}
+
+.hidden {
+    display: none;
+}
